@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+    <div class="header1">
+
+        <header class="animate__animated animate__fadeInDown animate__faster">
+            <div class="logo">
+                <img src="asets/photos/logo.png" alt="" class="logo-img">
+                <div class="title-logo">
+                    <h1 class="logo-title1">FIKFERJS</h1>
+                    <h1 class="logo-title2">FullStack Developer</h1>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li class="li-nav" id="home">
+                        <a href="#" onclick="reset()" class="a-nav">Home</a>
+                    </li>
+                    <li class="li-nav">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fikferwell@gmail.com&su=Halo, Mau Tanya Project "
+                            target="_blank" class="a-nav">Contact</a>
+                    </li>
+                    <li class="li-nav">
+                        <a href="#tentang" class="a-nav">About</a>
+                    </li>
+                </ul>
+                <button class="btn-cta" onclick="redir()">FOLLOW SAYA</button>
+            </nav>
+        </header>
+    </div>
+    <div class="container-intro">
+        <div class="intro animate__animated animate__fadeInDown  animate__fast ">
+            <p class="title">Hello Fikfer Here!</p>
+            <p class="description">Programmer Influencer From Village</p>
+            <img src="asets/fikfersukses.jpg" alt="" class="img-foto">
+            <div class="desc">
+                <p>WANTED</p>
+                <p class="card-description"> BY:HRD🤫</p>
+            </div>
+        </div>
+    </div>
+    <div class="parallax">
+        <div class="tentang">
+            <p class="title">WebDeveloper</p>
+            <p class="description">"Help More Customers with Digital Marketing, Make Buyers Feel Convenient"</p>
+            <button class="btn-cta" onclick="redirWhatsup()" target="_blank">LET'S CONNECT</button>
+        </div>
+        <div class="container-content">
+            <div class="reveal card animate__animated" data-animate="animate__fadeInRight" id="tentang">
+                <div class="card-item">
+                    <img src="asets/photos/kenaikan.png" alt="">
+                    <p class="card-title">Continuous Growth</p>
+                    <p class="card-description"> Focused on continuous growth through real projects, from simple landing
+                        pages to complete functional websites.</p>
+                </div>
+                <div class="card-item">
+                    <img src="asets/photos/rapih.png" alt="">
+                    <p class="card-title">Clean & Responsive Structure</p>
+                    <p class="card-description">Building structured and responsive websites with clean code, easy
+                        navigation, and comfortable user experience across devices.</p>
+                </div>
+                <div class="card-item">
+                    <img src="asets/photos/pelayanan.png" alt="">
+                    <p class="card-title">Clear Communication & Discipline</p>
+                    <p class="card-description">Prioritizing clear communication, verified results, and disciplined
+                        deadlines in every stage of development.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <p class="title">&copy; FIKRI FERDIAN HAKIM WEBSITE 2026</p>
+    </div>
+    <div class="alert">
+        <ul class="ul-alert">
+            <div class="wrapper-box">
+                <li class="li-alert">
+                    <a href="https://ig.me/m/fferdian.hakim" target="_blank" class="a-alert">
+                        <img src="asets/photos/ig.png" alt="" class="img-alert">
+                        <p class="t-alert">INSTAGRAM</p>
+                    </a>
+                </li>
+                <li class="li-alert">
+                    <a href="https://youtube.com/@fikferwell?sub_confirmation=1" target="_blank" class="a-alert">
+                        <img src="asets/photos/yt.png" alt="" class="img-alert">
+                        <p class="t-alert">YOU TUBE</p>
+                    </a>
+                </li>
+            </div>
+            <button class="btn-alert" onclick="closeAlert()">CLOSE</button>
+        </ul>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
